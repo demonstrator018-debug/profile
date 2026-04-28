@@ -1,7 +1,203 @@
-<div class="hero-image">
-    <div class="image-glow"></div>
-    <div class="nyc-animation">
-        <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?w=400&h=400&fit=crop&crop=faces" alt="Sidarth - Professional">
-        <div class="city-lights"></div>
-    </div>
-</div>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sidarth - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- NAV BAR -->
+    <nav class="navbar">
+        <div class="logo">SIDARTH</div>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#about">ABOUT</a></li>
+            <li><a href="#skills">SKILLS</a></li>
+            <li><a href="#projects">PROJECTS</a></li>
+            <li><a href="#contact">CONTACT</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-container">
+            <div class="hero-text">
+                <h1>HI, I'm <span>Sidarth</span></h1>
+                <h2>Data and Full Stack Developer</h2>
+                <p>I turn data into meaningful insights and build web applications that solve real problems</p>
+                <div class="hero-button">
+                    <a href="#projects" class="btn-primary">View Projects</a>
+                    <a href="#contact" class="btn-secondary">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-image">
+                <div class="image-glow"></div>
+                <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop&crop=faces" alt="Sidarth - Office Professional">
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="about-section">
+        <h2 class="section-title">About Me</h2>
+        <div class="about-container">
+            <div class="about-text">
+                <h3>Who I Am</h3>
+                <p>I'm passionate about building intelligent systems and web applications. My work combines data analysis, machine learning, and full stack development to create practical applications.</p>
+                <p>I enjoy transforming complex problems into structured, functional and user-friendly applications.</p>
+            </div>
+            <div class="about-highlight">
+                <div class="highlight-card">
+                    <h4>AI and Data</h4>
+                    <p>Machine learning models, data analytics</p>
+                </div>
+                <div class="highlight-card">
+                    <h4>Full Stack</h4>
+                    <p>Frontend interfaces and backend systems</p>
+                </div>
+                <div class="highlight-card">
+                    <h4>Problem Solving</h4>
+                    <p>Structured thinking and practical implementation</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="skills-section">
+        <h2 class="section-title">Technical Expertise</h2>
+        <div class="skill-container">
+            <div class="skill-category">
+                <h3>Core Development</h3>
+                <div class="skills-tags">
+                    <span>HTML5</span>
+                    <span>CSS3</span>
+                    <span>JavaScript</span>
+                    <span>Java</span>
+                    <span>Python</span>
+                </div>
+            <div class="skill-category">
+                <h3>Data & AI</h3>
+                <div class="skills-tags">
+                    <span>Machine Learning</span>
+                    <span>Data Analytics</span>
+                    <span>Pandas</span>
+                    <span>Numpy</span>
+                    <span>SQL</span>
+                </div>
+            </div>
+            <div class="skill-category">
+                <h3>Tools & Platforms</h3>
+                <div class="skills-tags">
+                    <span>Git</span>
+                    <span>MySQL</span>
+                    <span>VS Code</span>
+                    <span>REST API</span>
+                    <span>Backend Architecture</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="projects-section">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="project-block">
+            <h3 class="project-title">AI Weather-Based Outfit Recommender</h3>
+            <p class="project-hook">Intelligent system that analyzes real-time weather data to generate outfit recommendations.</p>
+            <div class="project-details">
+                <div class="project-points">
+                    <h4>Problem</h4>
+                    <p>Users often struggle to select appropriate outfits based on changing weather conditions and unpredictable forecasts.</p>
+                </div>
+                <div class="project-point">
+                    <h4>Solution</h4>
+                    <p>Designed a machine-learning system that processes weather parameters and generates context-aware outfit suggestions.</p>
+                </div>
+            <div class="project-tech">
+                <span>Python</span>
+                <span>Machine Learning</span>
+                <span>Data Processing</span>
+                <span>Model Evaluation</span>
+            </div>
+        </div>
+        <div class="project-block">
+            <h3 class="project-title">Full Stack Web Application</h3>
+            <p class="project-hook">Structured web platform integrating frontend design with backend logic</p>
+            <div class="project-details">
+                <div class="project-points">
+                    <h4>Problem</h4>
+                    <p>Many web applications lack structured architecture for interaction between frontend and backend systems.</p>
+                </div>
+                <div class="project-point">
+                    <h4>Solution</h4>
+                    <p>Built improved performance, structured data handling and enhanced user experience across devices.</p>
+                </div>
+            </div>
+            <div class="project-tech">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+                <span>Backend Architecture</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="contact-section">
+        <h2 class="section-title">Let's Connect</h2>
+        <div class="contact-container">
+            <div class="contact-info">
+                <h3>Get In Touch</h3>
+                <p>I'm open to collaborations, internships, and innovative projects. Feel free to reach out if you'd like to work together.</p>
+                <div class="contact-details">
+                    <p><strong>Email:</strong> sidarth@gmail.com</p>
+                    <p><strong>Location:</strong> India</p>
+                </div>
+            </div>
+            <div class="contact-form">
+                <form id="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                    <input type="email" placeholder="Your Email" required>
+                    <textarea rows="5" placeholder="Your Message" required></textarea>
+                    <button type="submit" class="btn-primary">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <h3>Sidarth</h3>
+                <p>Building intelligent systems and modern web applications</p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <a href="#home">HOME</a>
+                <a href="#about">ABOUT</a>
+                <a href="#skills">SKILLS</a>
+                <a href="#projects">PROJECTS</a>
+                <a href="#contact">CONTACT</a>
+            </div>
+            <div class="footer-contact">
+                <h4>Contact</h4>
+                <p>Email: sidarth@gmail.com</p>
+                <p>India</p>
+            </div>
+        <div class="footer-bottom">
+            © 2026 Sidarth. All rights reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Message sent! Sidarth will contact you soon.');
+            this.reset();
+        });
+    </script>
+</body>
+</html>
